@@ -1,0 +1,6 @@
+2025-04-11 03:12:14 - Request: Array
+(
+    [purchase_id] => 223
+)
+
+2025-04-11 03:12:14 - Affected rows: 1
